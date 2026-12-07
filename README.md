@@ -20,3 +20,26 @@ A simple C++ text-based menu-driven application for string manipulation. Built w
 
 ```bash
 g++ main.cpp -o string_toolkit
+```
+
+### Run
+
+Linux or macOS:
+
+```bash
+./string_toolkit
+```
+
+Windows PowerShell (compile with `g++ main.cpp -o string_toolkit.exe`):
+
+```powershell
+.\string_toolkit.exe
+```
+
+## Example output
+
+See [output.txt](output.txt) for a sample execution.
+
+## Contributors and license
+
+See [authors.md](authors.md) and [LICENSE](LICENSE). This is an introductory collaborative C++ learning project.
